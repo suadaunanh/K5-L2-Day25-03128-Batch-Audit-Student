@@ -7,7 +7,7 @@ Tôi mở 19 box #20–38 trên CVAT local: lo3 task **56/job 66**, lo4 task **5
 | # | Box | Kết quả | Bằng chứng chính |
 |---|---|---|---|
 | 20 | lo3 `s01f33:p7`, pp_id 4 | E6 · chinh | Car box trên bốt và bồn cây ở cam07, không có ô tô. |
-| 21 | lo3 `s01f33:p12`, pp_id 820 | **Chưa chấm** | Car ở xa bị ô tô phía trước che nhiều; 40 điểm LiDAR trong hộp, không đủ để khẳng định đúng hay sai. |
+| 21 | lo3 `s01f33:p12`, pp_id 820 | **Chưa chấm** | Đã mở lại task 56/job 66. Cam09 bị ô tô trắng gần hơn che gần hết vùng chiếu của box cách khoảng 46 m; 40 điểm LiDAR trong hộp chưa đủ để xác định thân xe, đáy hay kích thước. Giữ trống mã QC, ghi lý do vào `qc.csv`. |
 | 22 | lo3 `s03f14:p8`, pp_id 892 | OK | Cyclist nằm trong hộp; hướng sau sửa chỉ về phía đầu xe trên cam03. |
 | 23–26 | lo3 `s03f45:p7,p11,p16,p18` | E6 · chinh | Hộp Car nằm trên bụi cây, hàng rào cây hoặc mặt đường trống; không có ô tô trong hộp ở các camera phù hợp. |
 | 27 | lo3 `s05f12:p14`, pp_id 898 | OK | Ô tô xa nằm trong hộp ở cam05/cam09; 52 điểm trong hộp. |
@@ -18,4 +18,4 @@ Tôi mở 19 box #20–38 trên CVAT local: lo3 task **56/job 66**, lo4 task **5
 | 34–36 | lo4 `s03f52:p17`, `s04f07:p11,p26` | E6 · chinh | Hộp Cyclist phủ cây hoặc lan can, không thấy người đi xe đạp. #36 trước đó nghi E2 theo số đo, nhưng xem camera cho thấy điểm trong hộp là lan can nên ghi E6. |
 | 37–38 | lo4 `s04f27:p12,p15` | OK | Ô tô bạc và đen nằm trong hộp, LiDAR có 154 và 140 điểm. |
 
-Các mã trên là nhận xét QC trên **file sau sửa**, không phải đánh giá lại pre-label gốc. Riêng #21 cần người xem thêm ở CVAT trước khi điền để lo3 đủ 11/11. Mẫu lo3 chỉ có một Cyclist (#22); muốn xác minh yaw sau sửa trên hai Cyclist khác nhau thì cần mở thêm một box ngoài QC và ghi lượt audit. Hân và Hoà cần xét các lỗi lặp trong mẫu khi chốt `decision.md`; hiện tôi chưa đổi phán quyết của nhóm.
+Các mã trên là nhận xét QC trên **file sau sửa**, không phải đánh giá lại pre-label gốc. #21 đã được mở lại nhưng vẫn không đủ căn cứ để gán `OK` hay mã E; cần góc nhìn không bị che nếu muốn chấm dứt điểm. Mẫu lo3 chỉ có một Cyclist (#22); tôi đã mở thêm Cyclist `s05f24:p9`, pp_id 483, ngoài mẫu QC và ghi một lượt audit vòng 3. Trên cam08, mũi xe hướng trái nhưng hướng hộp sau xoay π chỉ phải: E1 riêng tại box này, cần Hân xem lại tác động tới phép sửa lo3. Kết quả này không tự thay đổi phán quyết của nhóm trong `decision.md`.
