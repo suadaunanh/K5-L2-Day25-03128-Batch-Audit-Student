@@ -1,5 +1,11 @@
 # Phong (P2) · Nhận xét danh sách box lo1, lo2
 
+## Cập nhật sau báo cáo T3
+
+Danh sách dưới đây là phần kiểm số trên **giả thuyết ban đầu** của vòng 1, trước khi nhóm cập nhật quy tắc trong `src/batch_checks.py`. Không dùng danh sách này để xác nhận L-Z ở lo1 hay L-XY trên Car ở lo2: báo cáo T3 hiện gắn **L-XY cho Cyclist + Pedestrian của lo1** (72 box, véc-tơ lệch tâm dài 0,288 m) và **L-SIZE cho lo2** (Car dài/rộng/cao gấp 1,09/1,06/1,04 lần lô đối chiếu; Cyclist gấp 1,03/1,13/0,84). Quy tắc mặt đất mới không gắn L-Z cho lo1; độ lệch tâm điểm Car có thể do LiDAR chỉ thấy một mặt xe nên không còn dùng để bật L-XY cho lo2.
+
+Hai cờ mới vẫn là **ứng viên cần kiểm trong CVAT**, chưa phải lỗi đã xác nhận. Tôi chưa mở box lo1/lo2 trên máy Hân, chưa gán mã lỗi và chưa dùng lượt `opened=Y`. Khi chọn box vòng 2, lấy cờ và số đo trong `ket-qua/batch_report.json`/`ket-qua/flags.csv` theo quy tắc mới, rồi ghi kết quả quan sát thực tế vào `audit_log.csv`.
+
 Tôi đối chiếu các box Hân chọn với `prelabel.json` và tính lại số điểm LiDAR, độ hở đáy, độ lệch tâm điểm. Frame, class và các số đo trong danh sách của Hân khớp. **Tôi chưa mở task lo1/lo2 trên máy Hân**, nên chưa xác nhận lỗi bằng view CVAT, chưa gán E2/E7/OK và chưa dùng lượt `opened=Y` nào.
 
 ## lo1 · Cyclist nghi lệch độ cao
