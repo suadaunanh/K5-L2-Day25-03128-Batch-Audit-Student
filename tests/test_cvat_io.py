@@ -59,6 +59,18 @@ def test_push_null_score_never_writes_a_default_score(tmp_path):
     assert rows[1]["attributes"] == [{"spec_id": 11, "value": "5"}]
 
 
+def test_push_labels_boxes_without_pp_id_by_frame_and_position(tmp_path):
+    state, env = env_for(tmp_path)
+    doc = {"frames": {"s01f12": [box(score=None), box(pp_id=0)], "s01f20": [box(pp_id=" ")]}}
+    assert push(tmp_path, doc, env).returncode == 0
+    rows = json.loads(state.read_text())
+    assert [row["attributes"] for row in rows] == [
+        [{"spec_id": 11, "value": "s01f12:p1"}],
+        [{"spec_id": 11, "value": "0"}],
+        [{"spec_id": 11, "value": "s01f20:p1"}],
+    ]
+
+
 def test_to_csv_keeps_null_score_boxes_under_min_score(tmp_path):
     pre, out = tmp_path / "p.json", tmp_path / "p.csv"
     pre.write_text(json.dumps({"frames": {"s01f10": [box(score=None), box(x=20.0, score=0.1), box(x=30.0, score=0.9)]}}))

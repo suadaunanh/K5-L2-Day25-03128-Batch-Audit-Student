@@ -7,6 +7,7 @@ Run it once per correction and add a fix_log.csv row each time. Corrections are 
 scale (length, width, height; --keep-base holds z - h/2), then dx/dy/dz, then dyaw.
 --class limits the change to one class, --only to listed boxes (frame:p<n>), --drop removes boxes.
 box ids are p<n>, the position in the frame of the INPUT file; dropping boxes renumbers the output.
+Only the geometry fields affected by the requested correction are updated.
 """
 
 import argparse
@@ -27,6 +28,12 @@ def parse_refs(values):
 
 
 def fix(doc, args):
+    scales = {"length": args.scale_l, "width": args.scale_w, "height": args.scale_h}
+    shifts = {"x": args.dx, "y": args.dy, "z": args.dz}
+    if any(not math.isfinite(value) or value <= 0 for value in scales.values()):
+        raise ValueError("hệ số --scale-* phải hữu hạn và > 0")
+    if not all(map(math.isfinite, (*shifts.values(), args.dyaw))):
+        raise ValueError("tham số dịch và xoay phải hữu hạn")
     only, drop = parse_refs(args.only), parse_refs(args.drop)
     known = {(f, f"p{n}") for f, items in doc["frames"].items() for n in range(1, len(items) + 1)}
     unknown = (only | drop) - known
@@ -41,22 +48,23 @@ def fix(doc, args):
             if ref in drop:
                 dropped += 1
                 continue
-            box = dict(box)
+            updates = {}
             if (not args.cls or box["label"] == args.cls) and (not only or ref in only):
-                base = box["z"] - box["height"] / 2
-                box["length"] *= args.scale_l
-                box["width"] *= args.scale_w
-                box["height"] *= args.scale_h
-                if args.keep_base:
-                    box["z"] = base + box["height"] / 2
-                box["x"] += args.dx
-                box["y"] += args.dy
-                box["z"] += args.dz
-                box["yaw"] = (box["yaw"] + args.dyaw) % math.tau
-                for key in ("x", "y", "z", "length", "width", "height", "yaw"):
-                    box[key] = round(box[key], 4)
+                updates = {key: box[key] * scale for key, scale in scales.items() if scale != 1}
+                for key, shift in shifts.items():
+                    if key == "z" and args.keep_base and "height" in updates:
+                        shift += (updates["height"] - box["height"]) / 2
+                    if shift:
+                        updates[key] = box[key] + shift
+                if args.dyaw:
+                    updates["yaw"] = (box["yaw"] + args.dyaw) % math.tau
+                updates = {key: round(value, 4) for key, value in updates.items()}
+                if any(not math.isfinite(value) or (key in scales and value <= 0)
+                       for key, value in updates.items()):
+                    raise ValueError(f"{frame}:p{n}: kết quả sửa không hữu hạn hoặc kích thước <= 0")
+            if any(value != box[key] for key, value in updates.items()):
                 changed += 1
-            out.append(box)
+            out.append({**box, **updates})
         frames[frame] = out
     return dict(doc, frames=frames), changed, dropped
 
@@ -78,14 +86,14 @@ def main():
     try:
         if args.out.exists() and not args.force:
             raise ValueError(f"{args.out} đã có; thêm --force nếu muốn ghi đè")
-        if min(args.scale_l, args.scale_w, args.scale_h) <= 0:
-            raise ValueError("hệ số --scale-* phải > 0")
         doc = json.loads(args.lot.read_text(encoding="utf-8"))
         fixed, changed, dropped = fix(doc, args)
+        result = json.dumps(fixed, ensure_ascii=False, indent=1, allow_nan=False) + "\n"
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        with args.out.open("w" if args.force else "x", encoding="utf-8") as output:
+            output.write(result)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f"{exc}\n")
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    args.out.write_text(json.dumps(fixed, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"sửa {changed} box, xóa {dropped} box -> {args.out}", file=sys.stderr)
 
 

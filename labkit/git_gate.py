@@ -6,8 +6,10 @@ import subprocess
 
 LOCK_TAG = "lock-d25"
 FINAL_TAG = "submit-d25"
+STUDENT_ID = r"[0-9A-Za-z]*[0-9][0-9A-Za-z]*"
+MEMBER_REPORT = re.compile(rf"report/team/({STUDENT_ID})_[^\s/]+\.md")
 FINAL_ADDITIONS = re.compile(
-    r"ket-qua/(?:present\.pdf|verdict_revised\.json)|report/team/(?:group_report|[0-9]+_[^\s/]+)\.md"
+    rf"ket-qua/(?:present\.pdf|verdict_revised\.json)|report/team/group_report\.md|{MEMBER_REPORT.pattern}"
 )
 
 
@@ -33,9 +35,6 @@ def check_after_lock(repo, final_ref, *, staged=False):
     if changed:
         raise ValueError("tệp đã khóa bị đổi: " + ", ".join(changed))
 
-MEMBER_REPORT = re.compile(r"report/team/([0-9]+)_[^\s/]+\.md")
-
-
 def team_members(repo):
     """Read MSSVs from the roster table in TEAM.md."""
     lines = (repo / "TEAM.md").read_text(encoding="utf-8-sig").splitlines()
@@ -53,7 +52,7 @@ def team_members(repo):
                 continue
             if not any(cells):
                 continue
-            if len(cells) != 4 or not re.fullmatch(r"[0-9]+", cells[0]) or not all(cells):
+            if len(cells) != 4 or not re.fullmatch(STUDENT_ID, cells[0]) or not all(cells):
                 raise ValueError("TEAM.md: điền MSSV, họ và tên, mã vai và phần việc cho mỗi thành viên")
             rows.append(cells[0])
     if not rows:
