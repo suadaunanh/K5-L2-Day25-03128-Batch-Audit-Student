@@ -1,0 +1,5 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo6,s02f34,p7,Car,2,P1,Y,E2,chinh,lot,Y,pp_id 253; view bên: đáy box lơ lửng ~0.5 m trên mặt đường; sửa cả lô --dz -0.44
+lo6,s01f43,p10,Car,2,P1,Y,E2,chinh,lot,Y,pp_id 185; view bên: đáy box lơ lửng ~0.5 m trên mặt đường; sửa cả lô --dz -0.44
+lo6,s03f57,p16,Car,2,P1,Y,E2,chinh,lot,Y,pp_id 261; view bên: đáy box lơ lửng ~0.5 m trên mặt đường; sửa cả lô --dz -0.44
+lo6,s03f57,p22,Cyclist,2,P1,Y,E2,chinh,lot,Y,pp_id 646; view bên: đáy box lơ lửng ~0.5 m trên mặt đường; sửa cả lô --dz -0.44
