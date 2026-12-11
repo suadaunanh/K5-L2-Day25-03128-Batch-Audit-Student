@@ -60,10 +60,10 @@
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "Không chỉ số nào của Car (123 box) hay Cyclist (49 box) vượt ngưỡng hoặc lệch so với lô khác. Chỉ có cảnh báo yếu ở Pedestrian (10 box): khoảng hở mặt đất +0,49 m, 6/10 box > 0,3 m; dưới 12 box nên ghi phiếu lỗi TK-2, không kết luận lỗi cả lô.",
+      "evidence": "Không chỉ số nào của Car (123 box) hay Cyclist (49 box) vượt ngưỡng hoặc lệch so với lô khác. Chỉ có cảnh báo yếu ở Pedestrian (10 box): khoảng hở mặt đất +0,49 m, 6/10 box > 0,3 m; dưới 12 box nên ghi phiếu lỗi TK-2, không kết luận lỗi cả lô. Mở 1 Pedestrian (pp_id 124): lơ lửng, lỗi lẻ ghi TK-2.",
       "verdict": "Release",
       "root_cause": "",
-      "opened": 0,
+      "opened": 1,
       "final_file": ""
     },
     "lo6": {

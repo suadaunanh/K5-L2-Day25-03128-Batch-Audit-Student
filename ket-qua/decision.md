@@ -13,4 +13,4 @@ Seed QC: `random.seed("03128")` · lệnh: `python scripts/qc_sample.py draw dat
 
 Luật quyết định nhóm dùng: giữ luật trong README. Lô có lỗi cả lô đã sửa và xác minh bằng box mở thì Release (lo1, lo3, lo4, lo6). Lô có cờ của script nhưng chưa mở box xác nhận thì Hold, không Release tệp sửa chưa kiểm và không Rework khi chưa chắc lỗi (không còn lô nào). Lô có số đo lệch nhưng box mở cho thấy vật thật hoặc lỗi lẻ không lặp lại thì Release (lo2). Lô không có cờ thì Release (lo5).
 
-Ghi chú: nhóm chưa rút và xem mẫu QC trước mốc `lock-d25`; cột lỗi trong mẫu sẽ điền sau khi rút QC. Ngân sách đã dùng theo `audit_log.csv`: 20/40.
+Ghi chú: nhóm chưa rút và xem mẫu QC trước mốc `lock-d25`; cột lỗi trong mẫu sẽ điền sau khi rút QC. Ngân sách đã dùng theo `audit_log.csv`: 21/40.

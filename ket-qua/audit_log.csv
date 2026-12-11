@@ -19,3 +19,4 @@ lo3,s05f24,p26,Cyclist,2,P1,Y,E1,chinh,lot,Y,pp_id 326; camera: đầu xe quay v
 lo4,s04f07,p6,Car,2,P1,Y,E3,chinh,lot,Y,pp_id 156; view trên + bên: đám điểm tràn ra ngoài box (box 4.06 x 1.58 x 1.29 m nhỏ hơn xe); sửa cả lô Car x1.17 giữ đáy
 lo4,s05f09,p5,Car,2,P1,Y,E3,chinh,lot,Y,pp_id 419; view trên + bên: đám điểm tràn ra ngoài box (box 4.00 x 1.52 x 1.24 m); sửa cả lô Car x1.17 giữ đáy
 lo4,s04f27,p7,Car,2,P1,Y,E3,chinh,lot,Y,pp_id 405; view trên + bên: đám điểm tràn ra ngoài box (box 3.92 x 1.57 x 1.23 m); sửa cả lô Car x1.17 giữ đáy
+lo5,s02f33,p18,Pedestrian,2,P1,Y,E2,chinh,box,N,pp_id 124; view bên: box lơ lửng trên mặt đất; script đo đáy box -0.85 m so với mặt đất quanh box -1.91 m; lỗi lẻ của model ghi phiếu TK-2
