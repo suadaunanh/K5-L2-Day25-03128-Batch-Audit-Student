@@ -1,23 +1,23 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p6,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,
-lo1,s01f29,p22,Cyclist,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,
-lo1,s01f59,p10,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,
-lo1,s01f59,p20,Cyclist,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,
-lo1,s03f21,p16,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,
-lo1,s03f21,p18,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,
-lo1,s03f49,p16,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,
-lo1,s03f49,p27,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,
-lo1,s03f49,p32,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,
-lo2,s01f05,p9,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f05,p18,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p20,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p28,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s02f22,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s02f22,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s03f33,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s04f12,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p18,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo1,s01f29,p6,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,P1,E6,chinh,"Đối chiếu LiDAR Top. Chỉ 11 điểm trong box sau sửa, trước sửa 8 điểm. Cần xem thêm góc bên và camera. Đề xuất từ LiDAR và camera (#1) · E6 chinh. Hai ảnh cho thấy cột, cây và xe đạp ven đường. 11 điểm LiDAR rời không tạo thân ô tô."
+lo1,s01f29,p22,Cyclist,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,P1,E6,chinh,Đối chiếu LiDAR Top. Điểm trong box giảm 66→48 và cụm điểm dồn về cạnh. Ưu tiên xem lại vị trí. Đề xuất từ LiDAR và camera (#2) · E6 chinh. Cả hai ảnh cho thấy hàng cây. Dải điểm tiếp tục cả trong và ngoài box; không tách được Cyclist riêng.
+lo1,s01f59,p10,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,P1,OK,,Đối chiếu LiDAR Top. Điểm trong box tăng 343→848 và tập trung ở một đầu. Cần nhìn thân xe trước khi kết luận vị trí. Đề xuất từ LiDAR và camera (#3) · OK. Ảnh xác nhận ô tô thật và box phủ phần xe thấy được. LiDAR chủ yếu trả về mặt sau.
+lo1,s01f59,p20,Cyclist,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,"Đối chiếu LiDAR Top. Điểm trong box tăng 27→67 và box ôm được thêm phần cụm điểm. Đề xuất từ LiDAR và camera (#4) · Chưa rõ. Một góc bị ô tô gần che, góc kia không cho thấy đủ vật đích. Chưa xác nhận được Cyclist."
+lo1,s03f21,p16,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,P1,E6,chinh,"Đối chiếu LiDAR Top. Có 34 điểm trong box sau sửa, tập trung gần một cạnh dọc. Cần xem thêm góc bên và camera. Đề xuất từ LiDAR và camera (#5) · E6 chinh. Điểm LiDAR thẳng hàng với hàng rào trên cả hai ảnh camera, không thấy thân Car tương ứng."
+lo1,s03f21,p18,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,Đối chiếu LiDAR Top. Điểm trong box tăng 7→28 và phần lớn nằm gần một đầu. Cần xem thêm góc bên và camera. Đề xuất từ LiDAR và camera (#6) · Chưa rõ. Camera cho thấy chiếc xe đạp màu vàng và hàng rào trong vùng chiếu. Cần tách điểm để phân biệt gán nhầm class với box cảnh nền.
+lo1,s03f49,p16,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,,,,"Đối chiếu LiDAR Top. Chỉ 10 điểm trong box trước và sau sửa. Cần kiểm tra vật thật trên camera. Đề xuất từ LiDAR và camera (#7) · Chưa rõ. Cả hai ảnh hướng vào hàng cây và chỉ có 10 điểm rời. Nghi E6, nhưng chưa loại được vật khuất sau cây."
+lo1,s03f49,p27,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,P1,E6,chinh,Đối chiếu LiDAR Top. Điểm trong box giảm 187→92 và cụm điểm nằm sát một cạnh. Ưu tiên xem lại vị trí. Đề xuất từ LiDAR và camera (#8) · E6 chinh. Điểm tập trung ở thân cây và lan can trong hai ảnh. Điểm trong box giảm 187 xuống 92 sau dịch.
+lo1,s03f49,p32,Car,65daa2a86e08590c6c72a17a7946db1e9af33411aef14d6ac79cbce035af87cb,P1,E6,chinh,"Đối chiếu LiDAR Top. Điểm trong box giảm 144→112 và dồn thành một dải gần cạnh. Ưu tiên xem lại vị trí. Đề xuất từ LiDAR và camera (#9) · E6 chinh. Dải điểm khớp hàng cây trong ảnh, không tạo hình ô tô. Điểm trong box giảm 144 xuống 112 sau dịch."
+lo2,s01f05,p9,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Đề xuất từ LiDAR và camera (#10) · OK. Hai góc xác nhận ô tô thật. LiDAR thấy chủ yếu mặt sau và box bám vùng xe.
+lo2,s01f05,p18,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Đề xuất từ LiDAR và camera (#11) · OK. Có người đi bộ ở vị trí chiếu và box bao người trên ảnh. Điểm LiDAR tập trung về một cạnh.
+lo2,s01f44,p20,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"Đề xuất từ LiDAR và camera (#12) · OK. Ảnh bên cho thấy box bao xe. Cụm điểm mặt bên nằm trong box, đáy gần mặt đường."
+lo2,s01f44,p28,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,Đề xuất từ LiDAR và camera (#13) · Chưa rõ. Có người cạnh xe đạp nhưng cây che chân. Cần phân biệt Pedestrian với Cyclist trước khi chấm class.
+lo2,s02f22,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"Đề xuất từ LiDAR và camera (#14) · OK. Xe thật rõ ở cả hai ảnh. Điểm LiDAR bám thân xe, box bao phần nhìn thấy từ góc bên."
+lo2,s02f22,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,Đề xuất từ LiDAR và camera (#15) · Chưa rõ. Hàng rào che phần dưới và có nhiều xe sát nhau. Chưa kết luận đáy hoặc mức che khuất.
+lo2,s03f33,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,"Sàng lọc LiDAR. Đáy trừ mặt đất quanh box -0.58 m và trừ mốc dưới box -0.59 m. Xem góc bên. Đề xuất từ LiDAR và camera (#16) · Chưa rõ. Một góc bị xe trắng che, góc kia có vật phía sau. Đáy thấp hơn hai mốc LiDAR khoảng 0,58 m nhưng chưa xác nhận đúng xe đích."
+lo2,s04f12,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Đề xuất từ LiDAR và camera (#17) · OK. Góc cam09 cho thấy box bám xe thật. Góc còn lại bị vật gần che.
+lo2,s05f28,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E2,chinh,"Sàng lọc LiDAR. Đáy trừ mặt đất quanh box -0.32 m và trừ mốc dưới box -0.29 m. Xem góc bên. Đề xuất từ LiDAR và camera (#18) · E2 chinh. Đáy thấp hơn mặt đường ước lượng khoảng 0,32 m và thấp hơn mốc dưới box khoảng 0,30 m. Ảnh bên cũng cho thấy đáy kéo xuống dưới xe."
+lo2,s05f28,p18,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,Đề xuất từ LiDAR và camera (#19) · Chưa rõ. Điểm chiếu ở mép ô tô và vùng có cây. Chưa xác nhận được vật thể Cyclist.
 lo3,s01f33,p7,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E6,chinh,"CVAT task 56; cam07: hộp Car nằm trên bốt và bồn cây, không có ô tô trong hộp."
 lo3,s01f33,p12,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
 lo3,s03f14,p8,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,OK,,"CVAT task 56; cam01/cam03: người đi xe đạp nằm trong hộp; hướng hộp sau sửa khớp đầu xe, đáy sát điểm nền."
@@ -37,25 +37,25 @@ lo4,s04f07,p11,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c
 lo4,s04f07,p26,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,E6,chinh,"CVAT task 57; cam05: hộp Cyclist phủ lan can, không có xe đạp; điểm LiDAR trong hộp là lan can."
 lo4,s04f27,p12,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"CVAT task 57; cam01/cam03: ô tô bạc nằm trong hộp, 154 điểm LiDAR, đáy sát mặt đường."
 lo4,s04f27,p15,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"CVAT task 57; cam09: ô tô đen nằm trong hộp, 140 điểm LiDAR, đáy gần mặt đường."
-lo5,s01f18,p1,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f18,p2,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f18,p31,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f40,p24,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s02f33,p12,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f13,p5,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f58,p4,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f58,p17,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p13,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p19,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p31,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo6,s01f56,p2,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s01f56,p5,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s01f56,p13,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s01f56,p16,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s03f57,p22,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s03f57,p30,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s03f57,p38,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s04f47,p16,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s05f41,p2,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s05f41,p15,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s05f41,p25,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
+lo5,s01f18,p1,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Sàng lọc LiDAR. Đáy trừ mặt đất quanh box -0.41 m và trừ mốc dưới box -0.70 m. Xem góc bên. Đề xuất từ LiDAR và camera (#39) · E6 chinh. Điểm đi theo cả dải hàng cây của dải phân cách. Camera không thấy ô tô tại box.
+lo5,s01f18,p2,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,Đề xuất từ LiDAR và camera (#40) · Chưa rõ. Có ô tô trong vùng chiếu nhưng các xe khác chắn ở hai góc. Chưa đủ để kiểm toàn bộ box.
+lo5,s01f18,p31,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,"Đề xuất từ LiDAR và camera (#41) · Chưa rõ. Box Pedestrian có 18 điểm. Vùng chiếu trùng gốc cây và hàng cây, có thể là E6."
+lo5,s01f40,p24,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,"Đề xuất từ LiDAR và camera (#42) · E6 chinh. Hai ảnh cho thấy thân cây, xe đạp và người ven đường. Không có thân ô tô khớp với 8 điểm trong box."
+lo5,s02f33,p12,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,"Sàng lọc LiDAR. Đáy trừ mặt đất quanh box +0.33 m và trừ mốc dưới box +0.17 m. Xem góc bên. Đề xuất từ LiDAR và camera (#43) · OK. Hai ảnh xác nhận có ô tô và box bao phần thấy được. Khoảng hở theo mốc dưới box khoảng 0,17 m."
+lo5,s04f13,p5,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,"Sàng lọc LiDAR. Đáy trừ mặt đất quanh box +0.53 m và trừ mốc dưới box +0.15 m. Xem góc bên. Đề xuất từ LiDAR và camera (#44) · E6 chinh. Điểm tập trung trên các thanh hàng rào trong hai góc camera, không thấy thân Car riêng."
+lo5,s04f58,p4,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Đề xuất từ LiDAR và camera (#45) · OK. Hai góc ảnh và cụm điểm LiDAR dày cho thấy box bám thân xe.
+lo5,s04f58,p17,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Đề xuất từ LiDAR và camera (#46) · E6 chinh. Điểm tạo mảng phẳng theo bảng biển và lan can ở cả hai ảnh. Không thấy ô tô tương ứng.
+lo5,s05f19,p13,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Đề xuất từ LiDAR và camera (#47) · E6 chinh. Cả hai ảnh cho thấy box Cyclist phủ hàng cây. Dải điểm tiếp tục theo mặt hàng cây ở ngoài box.
+lo5,s05f19,p19,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,"Đề xuất từ LiDAR và camera (#48) · E6 chinh. Hai góc cho thấy box phủ cây và cột, không thấy Cyclist tại vị trí cụm điểm."
+lo5,s05f19,p31,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,Sàng lọc LiDAR. Đáy trừ mặt đất quanh box +0.74 m và trừ mốc dưới box -0.07 m. Xem góc bên. Đề xuất từ LiDAR và camera (#49) · Chưa rõ. Camera chủ yếu thấy cây che vị trí box. Chưa xác nhận có người hoặc đáy box bị nổi.
+lo6,s01f56,p2,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,Sàng lọc LiDAR. Đáy trừ mặt đất quanh box +0.40 m và trừ mốc dưới box -0.30 m. Xem góc bên. Đề xuất từ LiDAR và camera (#50) · Chưa rõ. Có xe đạp sát vùng chiếu nhưng vật bị che. Hai mốc độ cao cho trái dấu; cần thấy bánh và mặt đường để chấm E2.
+lo6,s01f56,p5,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P1,E6,chinh,Đề xuất từ LiDAR và camera (#51) · E6 chinh. Điểm nằm trên đường của mặt kính tòa nhà. Cả hai camera đều cho thấy box chiếu lên mặt tiền.
+lo6,s01f56,p13,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P1,E6,chinh,"Sàng lọc LiDAR. Đáy trừ mặt đất quanh box +0.51 m và trừ mốc dưới box -0.36 m. Xem góc bên. Đề xuất từ LiDAR và camera (#52) · E6 chinh. Hai camera đều cho thấy cụm điểm chiếu trên hàng cây, chưa thấy Cyclist riêng ở đó."
+lo6,s01f56,p16,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,"Đề xuất từ LiDAR và camera (#53) · Chưa rõ. Có ô tô tối màu nhưng ô tô trắng che một phần. Chỉ 27 điểm, chưa đủ để kiểm toàn bộ box."
+lo6,s03f57,p22,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P1,OK,,Sàng lọc LiDAR. Box này đã góp bằng chứng vòng 2. Chọn hai box khác để xác minh vòng 3. Đề xuất từ LiDAR và camera (#54) · OK. Hai ảnh xác nhận có Cyclist và box phủ phần thấy được sau lan can. Box này đã xem ở vòng 2.
+lo6,s03f57,p30,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P1,E6,chinh,"Sàng lọc LiDAR. Tâm box cách cảm biến 0.63 m. Kiểm tra có phải điểm trên xe thu dữ liệu. Đề xuất từ LiDAR và camera (#55) · E6 chinh. Tâm box cách cảm biến 0,63 m. Từ 492 đến 508 trong 514 điểm có điểm tương ứng trong phạm vi 5 cm ở mỗi frame còn lại, phù hợp với điểm trên xe thu dữ liệu."
+lo6,s03f57,p38,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,Đề xuất từ LiDAR và camera (#56) · Chưa rõ. Điểm tập trung phía hàng cây sát xe lớn. Nghi E6 nhưng góc nhìn chưa đủ để loại trừ vật bị che.
+lo6,s04f47,p16,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P1,E6,chinh,"Đề xuất từ LiDAR và camera (#57) · E6 chinh. Dải điểm chạy qua cả hai đầu box và trùng hàng rào trong hai ảnh camera, không thấy Car riêng."
+lo6,s05f41,p2,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P1,OK,,"Đề xuất từ LiDAR và camera (#58) · OK. Xe thật hiện rõ ở hai góc. Box bao cụm điểm thân xe, đáy gần mốc mặt đường."
+lo6,s05f41,p15,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,"Đề xuất từ LiDAR và camera (#59) · Chưa rõ. Hai góc ảnh bị xe hoặc cột che. Điểm tập trung một đầu box, khó xác minh toàn bộ xe đích."
+lo6,s05f41,p25,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P1,OK,,Đề xuất từ LiDAR và camera (#60) · OK. Hai góc xác nhận có Car. Box ôm cụm điểm và đáy sát mốc mặt đường.
