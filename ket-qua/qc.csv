@@ -18,25 +18,25 @@ lo2,s03f33,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6b
 lo2,s04f12,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
 lo2,s05f28,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
 lo2,s05f28,p18,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo3,s01f33,p7,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
+lo3,s01f33,p7,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E6,chinh,"CVAT task 56; cam07: hộp Car nằm trên bốt và bồn cây, không có ô tô trong hộp."
 lo3,s01f33,p12,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s03f14,p8,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s03f45,p7,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s03f45,p11,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s03f45,p16,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s03f45,p18,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s05f12,p14,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s05f12,p16,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s05f24,p6,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s05f24,p18,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo4,s02f06,p23,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s02f06,p25,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s02f27,p23,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s03f52,p17,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s04f07,p11,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s04f07,p26,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s04f27,p12,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s04f27,p15,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
+lo3,s03f14,p8,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,OK,,"CVAT task 56; cam01/cam03: người đi xe đạp nằm trong hộp; hướng hộp sau sửa khớp đầu xe, đáy sát điểm nền."
+lo3,s03f45,p7,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E6,chinh,"CVAT task 56; cam01/cam03: hộp Car nằm trên bụi cây, không có ô tô."
+lo3,s03f45,p11,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E6,chinh,CVAT task 56; cam05/cam09: hộp Car phủ hàng rào cây; ô tô đỏ nằm ngoài hộp.
+lo3,s03f45,p16,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E6,chinh,"CVAT task 56; cam09: hộp Car nằm trên mặt đường giữa hai xe, không có ô tô trong hộp."
+lo3,s03f45,p18,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E6,chinh,CVAT task 56; cam05/cam06: hộp Car nằm trong bụi cây; chỉ 3 điểm LiDAR trong hộp.
+lo3,s05f12,p14,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,OK,,CVAT task 56; cam05/cam09: ô tô xa nằm trong hộp; 52 điểm LiDAR và đáy không lệch rõ.
+lo3,s05f12,p16,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E3,chinh,CVAT task 56; cam08: hộp Car chỉ phủ phần giữa xe van; chiều dài và cao đều thiếu rõ so với thân xe.
+lo3,s05f24,p6,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E4,chinh,"CVAT task 56; cam08: hộp gắn Car nhưng bao người đi xe máy, không phải ô tô."
+lo3,s05f24,p18,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P2,E4,chinh,"CVAT task 56; cam08: hộp gắn Car nhưng bao người và xe hai bánh ở giao lộ, không phải ô tô."
+lo4,s02f06,p23,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"CVAT task 57; cam08: ô tô trắng nằm trong hộp; 110 điểm LiDAR, đáy gần mặt đường."
+lo4,s02f06,p25,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,E6,chinh,"CVAT task 57; cam01/cam03: hộp Car phủ người đi bộ và bốt bên đường, không có ô tô; chỉ 2 điểm trong hộp."
+lo4,s02f27,p23,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,E6,chinh,"CVAT task 57; cam01/cam07: hộp Car phủ vỉa hè và bụi cây, không có ô tô."
+lo4,s03f52,p17,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,E6,chinh,"CVAT task 57; cam08: hộp Cyclist phủ cây và vật ven đường, không thấy người đi xe đạp."
+lo4,s04f07,p11,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,E6,chinh,"CVAT task 57; cam07/cam08: hộp Cyclist phủ cây sau rào chắn, không có xe đạp."
+lo4,s04f07,p26,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,E6,chinh,"CVAT task 57; cam05: hộp Cyclist phủ lan can, không có xe đạp; điểm LiDAR trong hộp là lan can."
+lo4,s04f27,p12,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"CVAT task 57; cam01/cam03: ô tô bạc nằm trong hộp, 154 điểm LiDAR, đáy sát mặt đường."
+lo4,s04f27,p15,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"CVAT task 57; cam09: ô tô đen nằm trong hộp, 140 điểm LiDAR, đáy gần mặt đường."
 lo5,s01f18,p1,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
 lo5,s01f18,p2,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
 lo5,s01f18,p31,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
