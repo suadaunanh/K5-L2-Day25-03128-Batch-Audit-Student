@@ -21,7 +21,7 @@ Chi tiết: [diagnosis.json](../../ket-qua/diagnosis.json), [decision.md](../../
 
 ## 2. Ngân sách
 
-Kế hoạch 40 lượt: vòng 2 là 24 (4/lô), vòng 3 là 12 (2/lô xác minh sau sửa), dự phòng 4. Thực tế **21/40** lượt `opened=Y`: lo1 5, lo2 4, lo3 4, lo4 3, lo5 1, lo6 4. lo4 dừng ở 3 box vì 3/3 đã đủ xác nhận; vòng 3 chưa mở box xác minh mà dựa vào chỉ số sau sửa và QC. Các thay đổi so với kế hoạch ghi ở cuối [audit_plan.md](../../ket-qua/audit_plan.md).
+Kế hoạch 40 lượt: vòng 2 là 24 (4/lô), vòng 3 là 12 (2/lô xác minh sau sửa), dự phòng 4. Theo `audit_log.csv`, hiện dùng **28/40** lượt: lo1 5, lo2 4, lo3 8, lo4 6, lo5 1, lo6 4. P1 mở 21 box trên CVAT; P2 xem thêm 4 Cyclist lo3 qua ảnh camera cục bộ và 3 Car lo4 qua biểu đồ LiDAR cục bộ, tính cả 7 lượt vào ngân sách nhưng chưa chấm mã lỗi vì không có giao diện CVAT. lo4 dừng xác nhận ở 3 box của P1 vì 3/3 đã cùng dấu hiệu. Vòng 3 chưa mở box xác minh; mẫu `qc.csv` mới được rút, chưa chấm. Các thay đổi so với kế hoạch ghi ở cuối [audit_plan.md](../../ket-qua/audit_plan.md).
 
 ## 3. Script đúng và nhầm
 

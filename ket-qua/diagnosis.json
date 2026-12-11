@@ -33,10 +33,10 @@
       "fix": {
         "dyaw": 3.14159265
       },
-      "evidence": "17 Cyclist có Car gần trong 8 m: 7 lệch > 135 độ, 3 lệch < 45 độ (tỉ lệ ngược 0,41; chiếm 70 %); lô khác 23-48 %. Kích thước, mặt đất, tâm bình thường. Mở 4 Cyclist ở vòng 2 (pp_id 802, 787, 957, 326), ảnh camera: cả 4 có đầu xe thật ngược khoảng 180 độ với hướng box. Sửa Cyclist --dyaw 3.14159265 (38 box): tỉ lệ ngược còn 0,18, chiếm 30 % như lô khác; hết L-YAW.",
+      "evidence": "17 Cyclist có Car gần trong 8 m: 7 lệch > 135 độ, 3 lệch < 45 độ (tỉ lệ ngược 0,41; chiếm 70 %); lô khác 23-48 %. P1 mở 4 Cyclist ở vòng 2 (pp_id 802, 787, 957, 326), ảnh camera: cả 4 có đầu xe thật ngược khoảng 180 độ với hướng box. P2 xem thêm 4 Cyclist khác qua ảnh camera cục bộ, đều chưa đủ rõ để chấm thêm E1; 4 lượt này vẫn tính vào opened. Sửa Cyclist --dyaw 3.14159265 (38 box): tỉ lệ ngược còn 0,18, chiếm 30 % như lô khác; hết L-YAW.",
       "verdict": "Release",
       "root_cause": "model",
-      "opened": 4,
+      "opened": 8,
       "final_file": "lo3_fixed.json"
     },
     "lo4": {
@@ -49,10 +49,10 @@
         "scale_h": 1.17,
         "keep_base": true
       },
-      "evidence": "Car 135 box: trung vị 3,54 x 1,49 x 1,27 m, 0 % trong Bảng 4.3; tỉ lệ so với lô khác 0,88 / 0,86 / 0,85 (đều nhau, gợi ý một hệ số co chung); lô khác ~4,02 x 1,73 x 1,50 m, 51-69 % trong bảng. Khoảng hở mặt đất Car 0,091 m bình thường nên giữ đáy. Mở 3 Car ở vòng 2 (pp_id 156, 419, 405), view trên và bên: cả 3 có đám điểm tràn ra ngoài box. Sửa Car x1,17 giữ đáy (135 box): tỉ lệ 1,02 / 1,00 / 1,00, 61 % trong bảng, khoảng hở 0,094 m; hết L-SIZE.",
+      "evidence": "Car 135 box: trung vị 3,54 x 1,49 x 1,27 m, 0 % trong Bảng 4.3; tỉ lệ so với lô khác 0,88 / 0,86 / 0,85 (đều nhau, gợi ý một hệ số co chung); lô khác ~4,02 x 1,73 x 1,50 m, 51-69 % trong bảng. Khoảng hở mặt đất Car 0,091 m bình thường nên giữ đáy. P1 mở 3 Car ở vòng 2 (pp_id 156, 419, 405), view trên và bên: cả 3 có đám điểm tràn ra ngoài box. P2 xem thêm 3 Car khác qua biểu đồ LiDAR cục bộ: số điểm trong box tăng sau scale nhưng chưa chấm E3 từ CVAT; 3 lượt vẫn tính vào opened. Sửa Car x1,17 giữ đáy (135 box): tỉ lệ 1,02 / 1,00 / 1,00, 61 % trong bảng, khoảng hở 0,094 m; hết L-SIZE.",
       "verdict": "Release",
       "root_cause": "model",
-      "opened": 3,
+      "opened": 6,
       "final_file": "lo4_fixed.json"
     },
     "lo5": {
