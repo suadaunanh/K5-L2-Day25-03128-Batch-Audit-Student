@@ -27,3 +27,5 @@ lo3,s05f12,p4,Cyclist,2,P2,Y,,,,,pp_id 739; xem camera cam06 từ dữ liệu g�
 lo4,s02f27,p9,Car,2,P2,Y,,,,,pp_id 324; plot top/side/front từ LiDAR gốc: điểm trong box 376 -> 751 sau scale 1.17; nghi box gốc nhỏ; chưa kiểm trong CVAT
 lo4,s04f07,p13,Car,2,P2,Y,,,,,pp_id 725; plot top/side/front từ LiDAR gốc: điểm trong box 119 -> 239 sau scale 1.17; nghi box gốc nhỏ; chưa kiểm trong CVAT
 lo4,s05f09,p9,Car,2,P2,Y,,,,,pp_id 257; plot top/side/front từ LiDAR gốc: điểm trong box 291 -> 1114 sau scale 1.17; nghi box gốc nhỏ; chưa kiểm trong CVAT
+lo1,s04f15,p3,Cyclist,3,,N,,,lot,,pp_id 732; hình chiếu LiDAR trước/sau từ dữ liệu cục bộ; số điểm trong box 64→101 nhưng tâm điểm còn lệch trái 0.27 m
+lo1,s03f49,p7,Cyclist,3,,N,,,lot,,pp_id 823; hình chiếu LiDAR trước/sau từ dữ liệu cục bộ; cụm điểm gần giữa box; lệch tâm 0.35→0.06 m; số điểm 158→444
