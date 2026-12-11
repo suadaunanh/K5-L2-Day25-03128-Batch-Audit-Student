@@ -7,10 +7,10 @@ Seed QC: `random.seed("03128")` · lệnh: `python scripts/qc_sample.py draw dat
 | lo1 | Release | L-XY (Cyclist + Pedestrian), đã sửa | chưa có QC | – | model | Tâm điểm lệch tâm box 0,288 m (lô khác 0,01–0,03 m); 4/4 Cyclist mở lệch cùng hướng −x/+y; sửa `--dx -0.34 --dy 0.37` còn 0,017 m; tệp cuối `lo1_fixed.json` |
 | lo2 | Release | không (L-NONE) | chưa có QC | – | – | Kích thước lệch lô khác nhưng không đều (Car 1,09/1,06/1,04; Cyclist 1,03/1,13/0,84); mở 4 box lạ nhất: 2 là vật thật (van 5,86 m, vật thấp 0,92 m), 2 lỗi lẻ khác kiểu (E2) |
 | lo3 | Release | L-YAW (Cyclist), đã sửa | chưa có QC | – | model | 7/17 Cyclist ngược với Car gần, chiếm 70 % (lô khác 23–48 %); 4/4 Cyclist mở ngược trên camera; sửa `--class Cyclist --dyaw π` về 30 %; tệp cuối `lo3_fixed.json` |
-| lo4 | Hold | L-SIZE (Car) | chưa có QC | – | model | Car 3,54 × 1,49 × 1,27 m, 0 % trong Bảng 4.3, tỉ lệ 0,88/0,86/0,85; sửa thử ×1,17 giữ đáy về 1,03/1,00/1,00; chưa mở box |
+| lo4 | Release | L-SIZE (Car), đã sửa | chưa có QC | – | model | Car 3,54 × 1,49 × 1,27 m, 0 % trong Bảng 4.3, tỉ lệ 0,88/0,86/0,85; 3/3 Car mở có điểm tràn ra ngoài box; sửa ×1,17 giữ đáy về 1,02/1,00/1,00, 61 % trong bảng; tệp cuối `lo4_fixed.json` |
 | lo5 | Release | không | chưa có QC | – | – | Không chỉ số nào vượt ngưỡng; Pedestrian +0,49 m chỉ 10 box → phiếu lỗi TK-2 |
 | lo6 | Release | L-Z (cả lô), đã sửa | chưa có QC | – | cảm biến | Khoảng hở Car 0,518 → 0,078 m (lô khác 0,079); 4/4 box mở lơ lửng ~0,5 m; tệp cuối `lo6_fixed.json` |
 
-Luật quyết định nhóm dùng: giữ luật trong README. Lô có lỗi cả lô đã sửa và xác minh bằng box mở thì Release (lo1, lo3, lo6). Lô có cờ của script nhưng chưa mở box xác nhận thì Hold, không Release tệp sửa chưa kiểm và không Rework khi chưa chắc lỗi (lo4). Lô có số đo lệch nhưng box mở cho thấy vật thật hoặc lỗi lẻ không lặp lại thì Release (lo2). Lô không có cờ thì Release (lo5).
+Luật quyết định nhóm dùng: giữ luật trong README. Lô có lỗi cả lô đã sửa và xác minh bằng box mở thì Release (lo1, lo3, lo4, lo6). Lô có cờ của script nhưng chưa mở box xác nhận thì Hold, không Release tệp sửa chưa kiểm và không Rework khi chưa chắc lỗi (không còn lô nào). Lô có số đo lệch nhưng box mở cho thấy vật thật hoặc lỗi lẻ không lặp lại thì Release (lo2). Lô không có cờ thì Release (lo5).
 
-Ghi chú: nhóm chưa rút và xem mẫu QC trước mốc `lock-d25`; cột lỗi trong mẫu sẽ điền sau khi rút QC. Ngân sách đã dùng theo `audit_log.csv`: 17/40.
+Ghi chú: nhóm chưa rút và xem mẫu QC trước mốc `lock-d25`; cột lỗi trong mẫu sẽ điền sau khi rút QC. Ngân sách đã dùng theo `audit_log.csv`: 20/40.

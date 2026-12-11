@@ -49,11 +49,11 @@
         "scale_h": 1.17,
         "keep_base": true
       },
-      "evidence": "Car 135 box: trung vị 3,54 x 1,49 x 1,27 m, 0 % trong Bảng 4.3; tỉ lệ so với lô khác 0,88 / 0,86 / 0,85 (đều nhau, gợi ý một hệ số co chung); lô khác ~4,02 x 1,73 x 1,50 m, 51-69 % trong bảng. Khoảng hở mặt đất Car 0,091 m bình thường nên giữ đáy. Sửa thử x1,17 đưa tỉ lệ về 1,03 / 1,00 / 1,00, 61 % trong bảng. Chưa mở box xác nhận.",
-      "verdict": "Hold",
+      "evidence": "Car 135 box: trung vị 3,54 x 1,49 x 1,27 m, 0 % trong Bảng 4.3; tỉ lệ so với lô khác 0,88 / 0,86 / 0,85 (đều nhau, gợi ý một hệ số co chung); lô khác ~4,02 x 1,73 x 1,50 m, 51-69 % trong bảng. Khoảng hở mặt đất Car 0,091 m bình thường nên giữ đáy. Mở 3 Car ở vòng 2 (pp_id 156, 419, 405), view trên và bên: cả 3 có đám điểm tràn ra ngoài box. Sửa Car x1,17 giữ đáy (135 box): tỉ lệ 1,02 / 1,00 / 1,00, 61 % trong bảng, khoảng hở 0,094 m; hết L-SIZE.",
+      "verdict": "Release",
       "root_cause": "model",
-      "opened": 0,
-      "final_file": ""
+      "opened": 3,
+      "final_file": "lo4_fixed.json"
     },
     "lo5": {
       "flag": false,

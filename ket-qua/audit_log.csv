@@ -16,3 +16,6 @@ lo3,s01f33,p23,Cyclist,2,P1,Y,E1,chinh,lot,Y,pp_id 802; camera: đầu xe quay v
 lo3,s03f14,p25,Cyclist,2,P1,Y,E1,chinh,lot,Y,pp_id 787; camera: đầu xe quay sang trái trong khi box chỉ sang phải (yaw 187°); ngược ~180°; sửa cả lô Cyclist --dyaw pi
 lo3,s03f45,p3,Cyclist,2,P1,Y,E1,chinh,lot,Y,pp_id 957; camera: đầu xe quay sang trái trong khi box chỉ sang phải (yaw 183°); ngược ~180°; sửa cả lô Cyclist --dyaw pi
 lo3,s05f24,p26,Cyclist,2,P1,Y,E1,chinh,lot,Y,pp_id 326; camera: đầu xe quay về phía sau trong khi box chỉ về trước-phải (yaw 250°); ngược; sửa cả lô Cyclist --dyaw pi
+lo4,s04f07,p6,Car,2,P1,Y,E3,chinh,lot,Y,pp_id 156; view trên + bên: đám điểm tràn ra ngoài box (box 4.06 x 1.58 x 1.29 m nhỏ hơn xe); sửa cả lô Car x1.17 giữ đáy
+lo4,s05f09,p5,Car,2,P1,Y,E3,chinh,lot,Y,pp_id 419; view trên + bên: đám điểm tràn ra ngoài box (box 4.00 x 1.52 x 1.24 m); sửa cả lô Car x1.17 giữ đáy
+lo4,s04f27,p7,Car,2,P1,Y,E3,chinh,lot,Y,pp_id 405; view trên + bên: đám điểm tràn ra ngoài box (box 3.92 x 1.57 x 1.23 m); sửa cả lô Car x1.17 giữ đáy
