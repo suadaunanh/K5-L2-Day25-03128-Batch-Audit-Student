@@ -33,11 +33,11 @@
       "fix": {
         "dyaw": 3.14159265
       },
-      "evidence": "17 Cyclist có Car gần trong 8 m: 7 lệch > 135 độ, 3 lệch < 45 độ (tỉ lệ ngược 0,41; chiếm 70 %); lô khác 23-48 %. Kích thước, mặt đất, tâm bình thường. Sửa thử xoay Cyclist 180 độ đưa tỉ lệ về 0,18 / 30 % như lô khác. Chưa mở camera xác nhận hướng thật.",
-      "verdict": "Hold",
+      "evidence": "17 Cyclist có Car gần trong 8 m: 7 lệch > 135 độ, 3 lệch < 45 độ (tỉ lệ ngược 0,41; chiếm 70 %); lô khác 23-48 %. Kích thước, mặt đất, tâm bình thường. Mở 4 Cyclist ở vòng 2 (pp_id 802, 787, 957, 326), ảnh camera: cả 4 có đầu xe thật ngược khoảng 180 độ với hướng box. Sửa Cyclist --dyaw 3.14159265 (38 box): tỉ lệ ngược còn 0,18, chiếm 30 % như lô khác; hết L-YAW.",
+      "verdict": "Release",
       "root_cause": "model",
-      "opened": 0,
-      "final_file": ""
+      "opened": 4,
+      "final_file": "lo3_fixed.json"
     },
     "lo4": {
       "flag": true,

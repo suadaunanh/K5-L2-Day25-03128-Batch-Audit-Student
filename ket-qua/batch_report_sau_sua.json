@@ -249,7 +249,7 @@
         },
         "cyclist_reversed_vs_nearest_car": {
           "n_lots": 5,
-          "median": 0.2
+          "median": 0.176
         },
         "reversed_share_of_reversed_or_aligned": {
           "n_lots": 5,
@@ -580,11 +580,11 @@
         },
         "cyclist_reversed_vs_nearest_car": {
           "n_lots": 5,
-          "median": 0.257
+          "median": 0.2
         },
         "reversed_share_of_reversed_or_aligned": {
           "n_lots": 5,
-          "median": 0.45
+          "median": 0.3
         }
       },
       "peer_alerts": [
@@ -677,9 +677,8 @@
   },
   {
     "lot": "lo3",
-    "flag": true,
-    "type": "L-YAW",
-    "rule": "batch_rule_yaw",
+    "flag": false,
+    "type": "L-NONE",
     "evidence": {
       "n_boxes": 183,
       "box_flags_by_class": {
@@ -796,10 +795,10 @@
       "median_points_dy_small": 0.012,
       "median_points_shift_small": 0.012,
       "n_cyclist_with_near_car": 17,
-      "n_reversed": 7,
-      "n_aligned": 3,
-      "cyclist_reversed_vs_nearest_car": 0.412,
-      "reversed_share_of_reversed_or_aligned": 0.7,
+      "n_reversed": 3,
+      "n_aligned": 7,
+      "cyclist_reversed_vs_nearest_car": 0.176,
+      "reversed_share_of_reversed_or_aligned": 0.3,
       "size_ratio_vs_peers_car": {
         "l": 0.994,
         "w": 1.004,
@@ -934,9 +933,7 @@
         }
       },
       "peer_alerts": [],
-      "same_alert_in_lots": {
-        "L-YAW": 1
-      },
+      "same_alert_in_lots": {},
       "model_wide_alerts": []
     }
   },
@@ -1203,11 +1200,11 @@
         },
         "cyclist_reversed_vs_nearest_car": {
           "n_lots": 5,
-          "median": 0.257
+          "median": 0.176
         },
         "reversed_share_of_reversed_or_aligned": {
           "n_lots": 5,
-          "median": 0.45
+          "median": 0.3
         }
       },
       "peer_alerts": [
@@ -1520,11 +1517,11 @@
         },
         "cyclist_reversed_vs_nearest_car": {
           "n_lots": 5,
-          "median": 0.257
+          "median": 0.2
         },
         "reversed_share_of_reversed_or_aligned": {
           "n_lots": 5,
-          "median": 0.45
+          "median": 0.3
         }
       },
       "peer_alerts": [
@@ -1817,7 +1814,7 @@
         },
         "cyclist_reversed_vs_nearest_car": {
           "n_lots": 5,
-          "median": 0.2
+          "median": 0.176
         },
         "reversed_share_of_reversed_or_aligned": {
           "n_lots": 5,

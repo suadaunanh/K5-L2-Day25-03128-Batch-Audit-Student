@@ -1,3 +1,4 @@
 lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
 lo6,lot,all,dz,-0.44,4/4 box mở ở vòng 2 lơ lửng ~0.5 m; script: mọi class cao hơn mặt đất (L-Z),192,ground gap Car 0.518 m; Cyclist 0.555 m; E2 Car 71%,ground gap Car 0.078 m; Cyclist 0.115 m (lô khác 0.079; 0.116); E2 Car 28%,
 lo1,lot,all,dx/dy,-0.34/+0.37,4/4 Cyclist mở ở vòng 2 lệch cùng hướng −x/+y; script: tâm điểm Cyclist+Pedestrian lệch tâm box (L-XY),220,lệch tâm điểm Cyc+Ped (−0.178; +0.227) m độ lớn 0.288 m (lô khác 0.01–0.03),lệch còn (−0.008; +0.015) m độ lớn 0.017 m; hết L-XY,
+lo3,lot,Cyclist,dyaw,3.14159265,4/4 Cyclist mở ở vòng 2 ngược đầu-đuôi trên camera; script: 7/17 Cyclist ngược với Car gần chiếm 70% (L-YAW),38,Cyclist ngược với Car gần 0.41; chiếm 70% (lô khác 23-48%),Cyclist ngược 0.18; chiếm 30% (như lô khác); hết L-YAW,

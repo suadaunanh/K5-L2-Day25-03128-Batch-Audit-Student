@@ -12,3 +12,7 @@ lo2,s01f44,p6,Cyclist,2,P1,Y,,,box,N,box cao 0.92 m; view bên: đám điểm t�
 lo2,s01f05,p3,Cyclist,2,P1,Y,E2,nhe,box,N,box dài 2.45 m nhưng điểm chỉ ở một đầu (~0.3 m); đáy box thấp hơn mặt đất ~0.3 m; lỗi lẻ
 lo2,s05f28,p3,Cyclist,2,P1,Y,E2,chinh,box,N,box 3.11 x 1.37 m; view bên: đáy box thấp hơn mặt đất ~0.6 m; đám điểm rộng như vật lớn hơn xe đạp (nghi sai class); lỗi lẻ
 lo2,s01f44,p21,Car,2,P1,Y,,,box,N,box dài 5.86 m; view trên + bên: điểm phủ hết chiều dài và đáy sát mặt đất; xe lớn thật (van); box đúng
+lo3,s01f33,p23,Cyclist,2,P1,Y,E1,chinh,lot,Y,pp_id 802; camera: đầu xe quay về phía sau trong khi box chỉ về phía trước (yaw 292°); ngược ~180°; sửa cả lô Cyclist --dyaw pi
+lo3,s03f14,p25,Cyclist,2,P1,Y,E1,chinh,lot,Y,pp_id 787; camera: đầu xe quay sang trái trong khi box chỉ sang phải (yaw 187°); ngược ~180°; sửa cả lô Cyclist --dyaw pi
+lo3,s03f45,p3,Cyclist,2,P1,Y,E1,chinh,lot,Y,pp_id 957; camera: đầu xe quay sang trái trong khi box chỉ sang phải (yaw 183°); ngược ~180°; sửa cả lô Cyclist --dyaw pi
+lo3,s05f24,p26,Cyclist,2,P1,Y,E1,chinh,lot,Y,pp_id 326; camera: đầu xe quay về phía sau trong khi box chỉ về trước-phải (yaw 250°); ngược; sửa cả lô Cyclist --dyaw pi
