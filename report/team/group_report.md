@@ -10,12 +10,12 @@
 
 | Batch | Chẩn đoán ban đầu (script) | Box mở (vòng 2) | Phép sửa giữ lại | Sau sửa | QC | Quyết định |
 |---|---|---|---|---|---|---|
-| lo1 | L-XY: tâm điểm Cyclist + Pedestrian lệch tâm box 0,288 m (lô khác 0,01–0,03) | 4/4 Cyclist lệch cùng hướng −x/+y; 1 Car là box ma (E6) | `--dx -0.34 --dy 0.37` (220 box) | lệch còn 0,017 m | <QC> | Release |
-| lo2 | L-SIZE (so lô khác): Car 1,09/1,06/1,04, Cyclist 1,03/1,13/0,84 | 4 box lạ nhất: 2 vật thật (van 5,86 m, vật thấp 0,92 m), 2 lỗi lẻ E2 khác kiểu | không sửa | – | <QC> | Release (L-NONE) |
-| lo3 | L-YAW: 7/17 Cyclist ngược với Car gần, chiếm 70 % (lô khác 23–48 %) | 4/4 Cyclist ngược đầu–đuôi trên camera (E1) | `--class Cyclist --dyaw π` (38 box) | ngược 0,18, chiếm 30 % | <QC> | Release |
-| lo4 | L-SIZE: Car 3,54 × 1,49 × 1,27 m, 0 % trong Bảng 4.3, tỉ lệ 0,88/0,86/0,85 | 3/3 Car có điểm tràn ra ngoài box (E3) | `--class Car --scale-l/w/h 1.17 --keep-base` (135 box) | tỉ lệ 1,02/1,00/1,00; 61 % trong bảng | <QC> | Release |
-| lo5 | không cờ; Pedestrian +0,49 m chỉ 10 box (cảnh báo yếu) | 1 Pedestrian lơ lửng (E2, lỗi lẻ, TK-2) | không sửa | – | <QC> | Release (L-NONE) |
-| lo6 | L-Z: khoảng hở mặt đất Car 0,518 m, Cyclist 0,555 m (lô khác 0,05–0,14) | 4/4 box lơ lửng ~0,5 m (E2) | `--dz -0.44` (192 box) | Car 0,078 m (lô khác 0,079) | <QC> | Release |
+| lo1 | L-XY: tâm điểm Cyclist + Pedestrian lệch tâm box 0,288 m (lô khác 0,01–0,03) | 4/4 Cyclist lệch cùng hướng −x/+y; 1 Car là box ma (E6) | `--dx -0.34 --dy 0.37` (220 box) | lệch còn 0,017 m | 7/9 lỗi chính (E6 6, E4 1) | Release |
+| lo2 | L-SIZE (so lô khác): Car 1,09/1,06/1,04, Cyclist 1,03/1,13/0,84 | 4 box lạ nhất: 2 vật thật (van 5,86 m, vật thấp 0,92 m), 2 lỗi lẻ E2 khác kiểu | không sửa | – | 2/10 (E2 2), 0 E6 | Release (L-NONE) |
+| lo3 | L-YAW: 7/17 Cyclist ngược với Car gần, chiếm 70 % (lô khác 23–48 %) | 4/4 Cyclist ngược đầu–đuôi trên camera (E1) | `--class Cyclist --dyaw π` (38 box) | ngược 0,18, chiếm 30 % | 8/11 (E6 5, E4 2, E3 1) | Release |
+| lo4 | L-SIZE: Car 3,54 × 1,49 × 1,27 m, 0 % trong Bảng 4.3, tỉ lệ 0,88/0,86/0,85 | 3/3 Car có điểm tràn ra ngoài box (E3) | `--class Car --scale-l/w/h 1.17 --keep-base` (135 box) | tỉ lệ 1,02/1,00/1,00; 61 % trong bảng | 5/8 (E6 5) | Release |
+| lo5 | không cờ; Pedestrian +0,49 m chỉ 10 box (cảnh báo yếu) | 1 Pedestrian lơ lửng (E2, lỗi lẻ, TK-2) | không sửa | – | 7/11 (E6 7) | Release (L-NONE) |
+| lo6 | L-Z: khoảng hở mặt đất Car 0,518 m, Cyclist 0,555 m (lô khác 0,05–0,14) | 4/4 box lơ lửng ~0,5 m (E2) | `--dz -0.44` (192 box) | Car 0,078 m (lô khác 0,079) | 7/11 (E6 6, E4 1) | Release |
 
 Chi tiết: [diagnosis.json](../../ket-qua/diagnosis.json), [decision.md](../../ket-qua/decision.md), [audit_log.csv](../../ket-qua/audit_log.csv), [fix_log.csv](../../ket-qua/fix_log.csv), [batch_report.json](../../ket-qua/batch_report.json) và [batch_report_sau_sua.json](../../ket-qua/batch_report_sau_sua.json) (sau sửa chỉ còn lo2 có cờ của script, đã bác bằng box mở).
 
@@ -34,7 +34,7 @@ Kế hoạch 40 lượt: vòng 2 là 24 (4/lô), vòng 3 là 12 (2/lô xác minh
 
 ## 5. Kết luận sau phản biện và điều nhóm bỏ sót
 
-- **Giữ hay đổi:** <ĐIỀN sau phản biện: giữ cả 6 quyết định hay đổi lô nào, và số liệu nào giải thích>
-- **Điều nhóm bỏ sót:** <ĐIỀN theo đáp án Coach công bố ở T7>
+- **Giữ hay đổi:** giữ cả 6 quyết định Release ở `lock-d25`, không tạo `verdict_revised.json`. QC có 36/60 lỗi chính, nhưng 29 là box ma E6 có ở 5/6 lô (lo1 6/9, lo3 5/11, lo4 5/8, lo5 7/11, lo6 6/11) và 0/10 ở lo2: lỗi chung của model, có sẵn từ pre-label, phép sửa không tạo ra; không có lỗi nào theo hướng phép sửa (không E1 ở lo3 trong mẫu, không E2 ở lo6, không E7 ở lo1). Lý do đầy đủ trong `decision.md`.
+- **Điều nhóm bỏ sót** (nhóm không có đáp án T7; đây là chỗ nhóm tự phát hiện muộn): (1) box ma E6 chiếm 29/60 box QC nhưng script không có quy tắc nào bắt được, nhóm chỉ thấy khi QC; (2) xoay 180° cả class Cyclist ở lo3 làm sai box pp_id 483 vốn đúng hướng (E1 sau sửa), phép sửa cả lô không xử lý được box model đoán ngược sẵn; (3) chưa làm T1 nên không có số đo công sửa pre-label trên frame Day 24.
 - **Chưa kiểm:** lỗi E4/E5/E8 (script không đo), class ít box (Pedestrian, Truck, Bus), 2 box lo6 (pp_id 295, 341) còn thấp hơn mặt đất ~0,26 m sau sửa, box ngoài 50 m.
 - **Giờ khóa bài:** nhóm không kịp khóa lúc 17:25 tại lớp; tag `lock-d25` đặt trước 0:00 ngày 12/12/2026, cùng hạn nộp của nhóm. Quyết định ban đầu (`diagnosis.json`) được viết lần đầu lúc 18:05 và cập nhật khi có box mở xác nhận.

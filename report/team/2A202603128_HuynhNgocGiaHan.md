@@ -23,7 +23,7 @@ MSSV **2A202603128** · Vai **P1**
 
 **Một điều tôi đổi hoặc vẫn còn phân vân:** tôi đổi lo2 từ Hold sang Release sau khi mở 4 box, vì box mở cho thấy vật thật và lỗi lẻ khác kiểu, không có lỗi lặp cả class. Tôi vẫn còn phân vân về hai box lo6 (295, 341) thấp ~0,26 m sau sửa: nếu QC lo6 cho thấy nhiều box bị lún thì phải giảm độ hạ.
 
-<ĐIỀN sau đáp án: điều tôi bỏ sót, kèm số đo và box kiểm chứng>
+**Điều tôi bỏ sót** (nhóm không có đáp án T7; tự đối chiếu bằng QC): script của tôi không có quy tắc nào bắt box ma trên hàng cây, hàng rào, lan can. Cờ E6 chỉ bắt box dưới 5 điểm, trong khi QC cho thấy 29/60 box trên tệp cuối là box ma (lo1 6/9, lo5 7/11, lo6 6/11), ví dụ lo6 `s04f47:p16` (pp_id 641) dải điểm trùng hàng rào. Ở lo3, xoay 180° cả class Cyclist làm sai box pp_id 483 vốn đúng hướng; tôi giữ phép sửa vì tỉ lệ Cyclist ngược của cả lô về 30 % như lô khác, và ghi box đó là lỗi lẻ.
 
 ## Exit ticket
 
