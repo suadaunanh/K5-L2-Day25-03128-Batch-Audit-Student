@@ -1,0 +1,2 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo6,lot,all,dz,-0.44,4/4 box mở ở vòng 2 lơ lửng ~0.5 m; script: mọi class cao hơn mặt đất (L-Z),192,ground gap Car 0.518 m; Cyclist 0.555 m; E2 Car 71%,ground gap Car 0.078 m; Cyclist 0.115 m (lô khác 0.079; 0.116); E2 Car 28%,
