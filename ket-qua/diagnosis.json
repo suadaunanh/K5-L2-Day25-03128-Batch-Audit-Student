@@ -1,0 +1,83 @@
+{
+  "group": "03128",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "Cyclist, Pedestrian",
+      "fix": {
+        "dx": -0.34,
+        "dy": 0.37
+      },
+      "evidence": "Cyclist + Pedestrian (72 box): tâm điểm LiDAR lệch tâm box (-0,178; +0,227) m, độ lớn 0,288 m; 5 lô khác 0,01-0,03 m. Kích thước và khoảng hở mặt đất bình thường. Sửa thử --dx -0.34 --dy 0.37 (lặp 3 vòng) đưa độ lệch về 0,018 m. Chưa mở box xác nhận trong CVAT nên chưa đưa tệp sửa vào ket-qua.",
+      "verdict": "Hold",
+      "root_cause": "model",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Script so với lô khác: Car tỉ lệ dài/rộng/cao 1,09 / 1,06 / 1,04 (61 box); Cyclist 1,03 / 1,13 / 0,84, 53 % trong Bảng 4.3 (lô khác 93-97 %). Ba tỉ lệ không đều nên không giống một phép co giãn chung; lo2 là lô duy nhất có Truck/Bus và không có pp_score/pp_id, gợi ý cảnh khác hoặc nguồn pre-label khác. Chưa mở box nên không kết luận lỗi cả lô.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dyaw": 3.14159265
+      },
+      "evidence": "17 Cyclist có Car gần trong 8 m: 7 lệch > 135 độ, 3 lệch < 45 độ (tỉ lệ ngược 0,41; chiếm 70 %); lô khác 23-48 %. Kích thước, mặt đất, tâm bình thường. Sửa thử xoay Cyclist 180 độ đưa tỉ lệ về 0,18 / 30 % như lô khác. Chưa mở camera xác nhận hướng thật.",
+      "verdict": "Hold",
+      "root_cause": "model",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.17,
+        "scale_w": 1.17,
+        "scale_h": 1.17,
+        "keep_base": true
+      },
+      "evidence": "Car 135 box: trung vị 3,54 x 1,49 x 1,27 m, 0 % trong Bảng 4.3; tỉ lệ so với lô khác 0,88 / 0,86 / 0,85 (đều nhau, gợi ý một hệ số co chung); lô khác ~4,02 x 1,73 x 1,50 m, 51-69 % trong bảng. Khoảng hở mặt đất Car 0,091 m bình thường nên giữ đáy. Sửa thử x1,17 đưa tỉ lệ về 1,03 / 1,00 / 1,00, 61 % trong bảng. Chưa mở box xác nhận.",
+      "verdict": "Hold",
+      "root_cause": "model",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Không chỉ số nào của Car (123 box) hay Cyclist (49 box) vượt ngưỡng hoặc lệch so với lô khác. Chỉ có cảnh báo yếu ở Pedestrian (10 box): khoảng hở mặt đất +0,49 m, 6/10 box > 0,3 m; dưới 12 box nên ghi phiếu lỗi TK-2, không kết luận lỗi cả lô.",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Car, Cyclist, Pedestrian",
+      "fix": {
+        "dz": -0.44
+      },
+      "evidence": "Khoảng hở mặt đất Car 0,518 m (117 box), Cyclist 0,555 m (56 box) so với lô khác 0,049-0,143 m; đáy so với điểm thấp nhất dưới box: Car 0,337 m. Cả 6 frame nâng đều (+0,43 đến +0,63 m). Mở 4 box (3 Car, 1 Cyclist), view bên: cả 4 lơ lửng ~0,5 m. Sau --dz -0.44: Car 0,078 m (lô khác 0,079), Cyclist 0,115 m (lô khác 0,116), E2 Car 71 % -> 28 %; hết L-Z.",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 4,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}
