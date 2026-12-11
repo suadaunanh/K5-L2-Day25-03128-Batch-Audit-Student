@@ -70,6 +70,11 @@ class ToolTest(unittest.TestCase):
         for name, entry in report.items():
             self.assertEqual(entry["type"], "L-Z" if name == self.LIFTED else "L-NONE", name)
             self.assertEqual(entry["flag"], name == self.LIFTED, name)
+        clean = report["lo1"]["evidence"]
+        self.assertEqual(clean["in_table_4_3_car"], 1.0)
+        self.assertEqual(clean["box_flags_by_class"]["Car"]["codes"]["E2"], {"n": 0, "rate": 0.0})
+        self.assertEqual(report[self.LIFTED]["evidence"]["other_lot_medians"]["median_base_car"],
+                         {"n_lots": 5, "median": -1.7})
         self.assertIn("median_base_car", report[self.LIFTED]["evidence"])
         with (self.tmp / "flags.csv").open(newline="", encoding="utf-8") as handle:
             rows = list(csv.DictReader(handle))
@@ -87,6 +92,64 @@ class ToolTest(unittest.TestCase):
                                 "--out", target, "--dz", "-0.6", check=False).returncode, 0)
         report = self.batch(self.tmp / "report_fixed.json", fixed=fixed)
         self.assertTrue(all(e["type"] == "L-NONE" for e in report.values()))
+
+    def test_fix_lot_keeps_fields_outside_the_requested_correction(self):
+        lot = self.tmp / "fix_input.json"
+        out = self.tmp / "fix_output.json"
+        doc = lot_doc("lo1")
+        first, second, third = doc["frames"][FRAMES[0]]
+        first.update(x=10.123456, width=1.876543, yaw=6.123456, pp_id="first")
+        lot.write_text(json.dumps(doc), encoding="utf-8")
+        fix_lot = ROOT / "src" / "fix_lot.py"
+        result = run(fix_lot, lot, "--out", out, "--only", f"{FRAMES[0]}:p1",
+                     "--drop", f"{FRAMES[0]}:p2", "--dz", "0.25")
+        fixed = json.loads(out.read_text(encoding="utf-8"))
+        self.assertEqual(fixed["frames"][FRAMES[0]], [dict(first, z=-0.7), third])
+        self.assertEqual(fixed["frames"][FRAMES[1]], doc["frames"][FRAMES[1]])
+        self.assertIn("sửa 1 box, xóa 1 box", result.stderr)
+        result = run(fix_lot, lot, "--out", out, "--force", "--scale-l", "nan", check=False)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual(json.loads(out.read_text(encoding="utf-8")), fixed)
+
+    def test_yaw_uses_spatially_nearest_car_and_only_eligible_cyclists(self):
+        fixed = self.tmp / "yaw"
+        fixed.mkdir()
+        doc = lot_doc("lo1")
+        cyclist = {"label": "Cyclist", "length": 1.8, "width": 0.6, "height": 1.5,
+                   "y": 0, "z": -0.95, "yaw": 3.14159}
+        for boxes in doc["frames"].values():
+            boxes.extend([dict(cyclist, x=x) for x in (12, 13, 40, 42, 44, 46, 48)])
+            # The farther Car agrees with the Cyclist's yaw.
+            boxes[1]["yaw"] = cyclist["yaw"]
+        (fixed / "lo1_fixed.json").write_text(json.dumps(doc), encoding="utf-8")
+        entries = self.tmp / "yaw_report.json"
+        run(ROOT / "src" / "batch_checks.py", self.data, "--fixed", fixed, "--out", entries)
+        yaw_entry = next(e for e in json.loads(entries.read_text(encoding="utf-8"))
+                         if e["lot"] == "lo1" and e["type"] == "L-YAW")
+        self.assertEqual(yaw_entry["evidence"]["n_cyclist"], 28)
+        self.assertEqual(yaw_entry["evidence"]["n_cyclist_with_near_car"], 8)
+        self.assertEqual(yaw_entry["evidence"]["cyclist_reversed_vs_nearest_car"], 1.0)
+
+    def test_peer_compare_flags_a_scale_inside_table_4_3(self):
+        fixed = self.tmp / "scaled"
+        fixed.mkdir()
+        doc = lot_doc("lo2")
+        for boxes in doc["frames"].values():
+            for box in boxes:  # 4.4 x 1.8 x 1.5 -> 5.06 x 2.07 x 1.725, still inside Table 4.3
+                box.update(length=box["length"] * 1.15, width=box["width"] * 1.15, height=box["height"] * 1.15)
+        (fixed / "lo2_fixed.json").write_text(json.dumps(doc), encoding="utf-8")
+        report = self.tmp / "scaled_report.json"
+        run(ROOT / "src" / "batch_checks.py", self.data, "--fixed", fixed, "--out", report)
+        entries = json.loads(report.read_text(encoding="utf-8"))
+        size = [e for e in entries if e["type"] == "L-SIZE"]
+        self.assertEqual([e["lot"] for e in size], ["lo2"])
+        self.assertEqual(size[0]["rule"], "peer_compare")
+        alerts = {a["metric"]: a for a in size[0]["evidence"]["peer_alerts"] if a["type"] == "L-SIZE"}
+        self.assertEqual(alerts["median_size_car.l"]["ratio"], 1.15)
+        self.assertEqual(size[0]["evidence"]["model_wide_alerts"], [])
+        # The lifted lot keeps its single L-Z alert; no other lot is flagged.
+        flagged = sorted((e["lot"], e["type"]) for e in entries if e["flag"])
+        self.assertEqual(flagged, [("lo2", "L-SIZE"), (self.LIFTED, "L-Z")])
 
     def test_qc_draw_is_seeded_and_covers_every_lot(self):
         first, second = self.tmp / "qc1.csv", self.tmp / "qc2.csv"

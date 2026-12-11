@@ -73,3 +73,7 @@ Mỗi lần mở ghi một dòng `opened=Y` kèm mã vai trong `audit_log.csv` (
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
 - thay đổi 11:44 ngày 11/12/2026: điền mã nhóm 03128 và làm rõ `other_lot_medians` là số liệu P1 cần xuất để kiểm chứng đối chiếu; không đổi giả thuyết, ngưỡng hay ngân sách của bản nháp đã push.
+- thay đổi 11:52 ngày 11/12/2026: L-Z chỉ bật cờ khi khoảng hở với mặt đất quanh box **và** khoảng hở với điểm thấp nhất dưới box đều > 0,25 m; so với lô khác dùng khoảng hở mặt đất thay cho đáy box; đáy tham chiếu VF chỉ ghi làm bằng chứng. Vì đáy Cyclist thay đổi theo địa hình (−1,58 đến −1,14 m giữa các lô) làm cả 6 lô bị báo L-Z, và vòng mặt đất bắt nhầm mặt đường khi Cyclist đứng trên vỉa hè.
+- thay đổi 11:52 ngày 11/12/2026: L-XY đo trên Cyclist + Pedestrian gộp, ngưỡng 0,20 m (thay cho mọi class, 0,30 m); Car chỉ ghi số. Vì tâm điểm của Car lệch 0,9–1,2 m ở mọi lô do LiDAR chỉ thấy một mặt xe.
+- thay đổi 11:52 ngày 11/12/2026: L-YAW thêm điều kiện số Cyclist lệch > 135° chiếm ≥ 60 % trong (lệch > 135° + lệch < 45°). Vì xe đi hai chiều là bình thường: tỉ lệ ngược tự nhiên ở các lô là 0,13–0,37.
+- thay đổi 11:52 ngày 11/12/2026: một class cần ≥ 12 box (thay cho ≥ 5) mới được bật cờ cả lô; class ít box hơn vẫn đo và ghi `"weak": true`. Vì Pedestrian (5–13 box), Truck (8) và Bus (2) tạo cảnh báo không ổn định, đúng như kế hoạch đã nêu là không đủ để kết luận một mình.
