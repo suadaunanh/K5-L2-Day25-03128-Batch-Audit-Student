@@ -1,5 +1,7 @@
 # Phong (P2) · Vòng 1: lo3, lo4
 
+Sau khi có `box-nen-mo-t4.md`, bảng lo3 dưới đây trùng bốn `pp_id` Hân chọn cho P3 mở vòng 2. Bảng lo4 dưới đây là mẫu kiểm số gần trung vị, **khác** bốn box gần cảm biến Hân chọn cho vòng 2. Để không dùng thêm lượt soi, P3 theo `box-nen-mo-t4.md`; bảng này giữ lại cách tôi kiểm số ở vòng 1.
+
 Tôi đối chiếu `ket-qua/batch_report.json` với box trong `data/lo3/prelabel.json` và `data/lo4/prelabel.json`. Đây là danh sách chọn **trước khi mở CVAT**; tôi chưa xác nhận lỗi bằng ảnh camera hoặc point cloud trên CVAT, chưa ghi mã lỗi và chưa dùng lượt `opened=Y`.
 
 ## lo3 · Kiểm hướng Cyclist

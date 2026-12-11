@@ -6,6 +6,19 @@ Danh sách dưới đây là phần kiểm số trên **giả thuyết ban đầ
 
 Hai cờ mới vẫn là **ứng viên cần kiểm trong CVAT**, chưa phải lỗi đã xác nhận. Tôi chưa mở box lo1/lo2 trên máy Hân, chưa gán mã lỗi và chưa dùng lượt `opened=Y`. Khi chọn box vòng 2, lấy cờ và số đo trong `ket-qua/batch_report.json`/`ket-qua/flags.csv` theo quy tắc mới, rồi ghi kết quả quan sát thực tế vào `audit_log.csv`.
 
+### Box vòng 2 theo `box-nen-mo-t4.md`
+
+Bốn Cyclist của lo1 Hân chọn đều lệch tâm điểm trong box theo hướng −x, +y. Tôi tính lại từ LiDAR và được:
+
+| Frame:box | `pp_id` | Tâm điểm − tâm box (x; y) | Điểm trong box |
+| --- | ---: | --- | ---: |
+| `s01f29:p9` | 56 | (−0,393; +0,490) m | 100 |
+| `s01f59:p22` | 536 | (−0,453; +0,317) m | 50 |
+| `s03f21:p19` | 309 | (−0,234; +0,465) m | 35 |
+| `s05f39:p16` | 99 | (−0,240; +0,322) m | 54 |
+
+Ở lo2, bốn box Hân chọn là các ca kích thước khác nhau, không cho thấy ngay một hệ số sửa chung: Cyclist `s01f44:p6` cao **0,924 m**, Cyclist `s01f05:p3` cao **1,145 m**, Cyclist `s05f28:p3` rộng **1,367 m**, Car `s01f44:p21` dài **5,856 m**. Dữ liệu lo2 không có `pp_id` gốc; trong CVAT dùng `frame:pN` như bảng T4. Cần xem camera và đám điểm để phân biệt box sai với vật thật có kích thước khác thường. Tôi chưa mở các box này; bảng chỉ xác nhận ID và số đo.
+
 Tôi đối chiếu các box Hân chọn với `prelabel.json` và tính lại số điểm LiDAR, độ hở đáy, độ lệch tâm điểm. Frame, class và các số đo trong danh sách của Hân khớp. **Tôi chưa mở task lo1/lo2 trên máy Hân**, nên chưa xác nhận lỗi bằng view CVAT, chưa gán E2/E7/OK và chưa dùng lượt `opened=Y` nào.
 
 ## lo1 · Cyclist nghi lệch độ cao
