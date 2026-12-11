@@ -33,7 +33,7 @@
       "fix": {
         "dyaw": 3.14159265
       },
-      "evidence": "17 Cyclist có Car gần trong 8 m: 7 lệch > 135 độ, 3 lệch < 45 độ (tỉ lệ ngược 0,41; chiếm 70 %); lô khác 23-48 %. P1 mở 4 Cyclist ở vòng 2 (pp_id 802, 787, 957, 326), ảnh camera: cả 4 có đầu xe thật ngược khoảng 180 độ với hướng box. P2 xem thêm 4 Cyclist khác qua ảnh camera cục bộ, đều chưa đủ rõ để chấm thêm E1; 4 lượt này vẫn tính vào opened. Sửa Cyclist --dyaw 3.14159265 (38 box): tỉ lệ ngược còn 0,18, chiếm 30 % như lô khác; hết L-YAW. Vòng 3 P2 mở pp_id 483 trên task 56 bản sửa: cam08 cho thấy mũi xe hướng trái nhưng yaw sau sửa chỉ phải (E1 riêng); cần xét trước khi chốt phép sửa.",
+      "evidence": "17 Cyclist có Car gần trong 8 m: 7 lệch > 135 độ, 3 lệch < 45 độ (tỉ lệ ngược 0,41; chiếm 70 %); lô khác 23-48 %. P1 mở 4 Cyclist ở vòng 2 (pp_id 802, 787, 957, 326), ảnh camera: cả 4 có đầu xe thật ngược khoảng 180 độ với hướng box. P2 xem thêm 4 Cyclist khác qua ảnh camera cục bộ, đều chưa đủ rõ để chấm thêm E1; 4 lượt này vẫn tính vào opened. Sửa Cyclist --dyaw 3.14159265 (38 box): tỉ lệ ngược còn 0,18, chiếm 30 % như lô khác; hết L-YAW. Vòng 3 P2 mở pp_id 483 trên task 56 bản sửa: cam08 cho thấy mũi xe hướng trái nhưng yaw sau sửa chỉ phải. Hân chốt là E1 riêng lẻ còn lại sau sửa, giữ phép xoay lo3.",
       "verdict": "Release",
       "root_cause": "model",
       "opened": 9,

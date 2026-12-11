@@ -21,7 +21,7 @@ Chi tiết: [diagnosis.json](../../ket-qua/diagnosis.json), [decision.md](../../
 
 ## 2. Ngân sách
 
-Kế hoạch 40 lượt: vòng 2 là 24 (4/lô), vòng 3 là 12 (2/lô xác minh sau sửa), dự phòng 4. Theo `audit_log.csv`, hiện dùng **29/40** lượt: lo1 5, lo2 4, lo3 9, lo4 6, lo5 1, lo6 4. P1 mở 21 box trên CVAT; P2 xem 4 Cyclist lo3 qua ảnh camera cục bộ và 3 Car lo4 qua biểu đồ LiDAR cục bộ (7 lượt tính vào ngân sách, chưa chấm mã lỗi), rồi mở thêm Cyclist lo3 `s05f24:p9`, pp_id 483, trên task 56 bản sửa ở vòng 3. Box này ghi E1: hướng hộp sau xoay π ngược mũi xe trên cam08. Mẫu QC trên tệp cuối đã được chấm 45/60; riêng #21 lo3 còn trống vì bị xe gần che. lo4 dừng xác nhận vòng 2 ở 3 box của P1 vì 3/3 đã cùng dấu hiệu. Cần xét ca E1 mới trước khi chốt phép sửa lo3. Các thay đổi so với kế hoạch ghi ở cuối [audit_plan.md](../../ket-qua/audit_plan.md).
+Kế hoạch 40 lượt: vòng 2 là 24 (4/lô), vòng 3 là 12 (2/lô xác minh sau sửa), dự phòng 4. Theo `audit_log.csv`, hiện dùng **29/40** lượt: lo1 5, lo2 4, lo3 9, lo4 6, lo5 1, lo6 4. P1 mở 21 box trên CVAT; P2 xem 4 Cyclist lo3 qua ảnh camera cục bộ và 3 Car lo4 qua biểu đồ LiDAR cục bộ (7 lượt tính vào ngân sách, chưa chấm mã lỗi), rồi mở thêm Cyclist lo3 `s05f24:p9`, pp_id 483, trên task 56 bản sửa ở vòng 3. Box này ghi E1: hướng hộp sau xoay π ngược mũi xe trên cam08. Hân xác nhận đây là lỗi lẻ còn lại sau sửa và giữ phép xoay lo3. Mẫu QC trên tệp cuối đã chấm 46/60; #21 lo3 được Hân chốt OK kèm ghi chú xe gần che gần hết vùng chiếu, P2 không xác nhận độc lập toàn bộ box. lo4 dừng xác nhận vòng 2 ở 3 box của P1 vì 3/3 đã cùng dấu hiệu. Các thay đổi so với kế hoạch ghi ở cuối [audit_plan.md](../../ket-qua/audit_plan.md).
 
 ## 3. Script đúng và nhầm
 
