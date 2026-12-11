@@ -9,11 +9,11 @@
         "dx": -0.34,
         "dy": 0.37
       },
-      "evidence": "Cyclist + Pedestrian (72 box): tâm điểm LiDAR lệch tâm box (-0,178; +0,227) m, độ lớn 0,288 m; 5 lô khác 0,01-0,03 m. Kích thước và khoảng hở mặt đất bình thường. Sửa thử --dx -0.34 --dy 0.37 (lặp 3 vòng) đưa độ lệch về 0,018 m. Chưa mở box xác nhận trong CVAT nên chưa đưa tệp sửa vào ket-qua.",
-      "verdict": "Hold",
+      "evidence": "Cyclist + Pedestrian (72 box): tâm điểm LiDAR lệch tâm box (-0,178; +0,227) m, độ lớn 0,288 m; 5 lô khác 0,01-0,03 m. Kích thước và khoảng hở mặt đất bình thường. Mở 4 Cyclist ở vòng 2 (pp_id 56, 536, 309, 99), view trên: cả 4 có đám điểm lệch cùng hướng -x/+y so với box. Sửa cả lô --dx -0.34 --dy 0.37 (lặp đo 3 vòng): độ lệch còn 0,017 m, hết L-XY trong batch_report_sau_sua.json.",
+      "verdict": "Release",
       "root_cause": "model",
-      "opened": 0,
-      "final_file": ""
+      "opened": 5,
+      "final_file": "lo1_fixed.json"
     },
     "lo2": {
       "flag": false,

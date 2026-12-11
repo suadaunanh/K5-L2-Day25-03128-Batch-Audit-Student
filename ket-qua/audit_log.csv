@@ -3,3 +3,8 @@ lo6,s02f34,p7,Car,2,P1,Y,E2,chinh,lot,Y,pp_id 253; view bên: đáy box lơ lử
 lo6,s01f43,p10,Car,2,P1,Y,E2,chinh,lot,Y,pp_id 185; view bên: đáy box lơ lửng ~0.5 m trên mặt đường; sửa cả lô --dz -0.44
 lo6,s03f57,p16,Car,2,P1,Y,E2,chinh,lot,Y,pp_id 261; view bên: đáy box lơ lửng ~0.5 m trên mặt đường; sửa cả lô --dz -0.44
 lo6,s03f57,p22,Cyclist,2,P1,Y,E2,chinh,lot,Y,pp_id 646; view bên: đáy box lơ lửng ~0.5 m trên mặt đường; sửa cả lô --dz -0.44
+lo1,s01f29,p9,Cyclist,2,P1,Y,E7,chinh,lot,Y,pp_id 56; view trên: đám điểm lệch về −x/+y so với box (script −0.39; +0.49 m); box dịch −0.34x +0.37y ôm đám điểm; sửa cả lô
+lo1,s01f59,p22,Cyclist,2,P1,Y,E7,chinh,lot,Y,pp_id 536; view trên: đám điểm dồn ở góc −x/+y của box (script −0.45; +0.32 m); sửa cả lô --dx -0.34 --dy 0.37
+lo1,s03f21,p19,Cyclist,2,P1,Y,E7,chinh,lot,Y,pp_id 309; view trên: đám điểm nằm sát cạnh −x; lệch +y (script −0.23; +0.47 m); sửa cả lô --dx -0.34 --dy 0.37
+lo1,s05f39,p16,Cyclist,2,P1,Y,E7,chinh,lot,Y,pp_id 99; view trên: đám điểm nằm ở cạnh −x; lệch +y (script −0.24; +0.32 m); sửa cả lô --dx -0.34 --dy 0.37
+lo1,s01f59,p40,Car,2,P1,Y,E6,chinh,box,N,pp_id 233; box Car 3.85 m bao trùm vị trí cảm biến (0.5 m); điểm trong box là thân xe thu dữ liệu: box ma; phiếu TK-1
